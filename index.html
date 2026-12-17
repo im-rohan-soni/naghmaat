@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#161431" />
+    <title>naghmaat. — picked for you</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-mood="peaceful">
+    <div id="sky" aria-hidden="true"></div>
+    <div class="night" aria-hidden="true">
+      <i class="meteor"></i><i class="meteor"></i> <i class="lantern"></i
+      ><i class="lantern"></i><i class="lantern"></i>
+    </div>
+    <header>
+      <div class="logo">naghmaat<span>.</span></div>
+      <button id="change">
+        <svg viewBox="0 0 24 24">
+          <path d="M20 15A9 9 0 0 1 9 4a8.6 8.6 0 1 0 11 11Z" />
+          <path d="M17 3v6m-3-3h6" /></svg
+        ><span id="world">Peaceful</span>
+      </button>
+      <button id="library">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 4v16M8 4v16m5-15 4-1 4 15-4 1z" /></svg
+        >Library
+      </button>
+    </header>
+    <main>
+      <button
+        id="portrait"
+        aria-label="Tap the moon for a surprise or swipe to change songs"
+      >
+        <span class="scene"
+          ><img
+            id="art"
+            src="moods/peaceful.webp"
+            alt="A woman in a navy sari listening to music on a golden moon"
+        /></span>
+        <span id="bubble" role="status"></span>
+      </button>
+      <div class="deck">
+        <button id="nextQuote" aria-label="Next note. Tap or swipe to dismiss.">
+          <svg class="letter" viewBox="0 0 40 36">
+            <rect x="2" y="6" width="36" height="26" rx="4" />
+            <path d="m3 8 17 13L37 8M3 30l13-12m8 0 13 12" />
+            <path
+              fill="#ffacc7"
+              d="M20 25Q8 17 15 14Q18 13 20 16Q23 12 26 15Q30 19 20 25"
+            />
+          </svg>
+          <span id="quote"></span>
+        </button>
+      </div>
+      <div class="chips">
+        <span id="pick" class="pill" hidden
+          ><span aria-hidden="true">♥</span>favourite</span
+        >
+        <button class="pill" id="upNext">
+          <span class="hint">Up next</span>
+          <span class="line"><span id="queued"></span></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 4 20 12 7 20Z" />
+          </svg>
+        </button>
+      </div>
+      <section>
+        <div class="row">
+          <div class="record" aria-hidden="true"></div>
+          <div class="metadata" aria-live="polite">
+            <h1 class="line"><span id="title"></span></h1>
+            <div class="line byline"><span id="artist"></span></div>
+          </div>
+          <button id="heart" aria-label="Favourite">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 21S2 15 2 8.5C2 3 9 1 12 6.7 15 1 22 3 22 8.5 22 15 12 21 12 21Z"
+              />
+            </svg>
+          </button>
+        </div>
+        <input
+          id="seek"
+          type="range"
+          min="0"
+          max="1000"
+          value="0"
+          aria-label="Seek"
+        />
+        <div class="times">
+          <span id="elapsed">0:00</span><span id="duration">–:––</span>
+        </div>
+        <div class="controls">
+          <button id="shuffle" aria-label="Shuffle"></button>
+          <button id="prev" aria-label="Previous"></button>
+          <button id="play" aria-label="Play"></button>
+          <button id="next" aria-label="Next"></button>
+          <button id="repeat" aria-label="Repeat one"></button>
+        </div>
+        <div id="status" role="status"></div>
+        <audio id="audio" preload="none"></audio>
+      </section>
+
+      <footer>
+        Made by Rohan <span aria-hidden="true"> & </span> Sponsored by Radhika
+      </footer>
+    </main>
+    <dialog id="intro" aria-labelledby="introTitle">
+      <div class="inscription">naghmaat<span>.</span></div>
+      <button class="close" aria-label="Close welcome"></button>
+
+      <svg class="introNote" aria-hidden="true" viewBox="0 0 96 84">
+        <defs>
+          <linearGradient id="goldenNote" x2=".4" y2="1">
+            <stop stop-color="#fff7cd" />
+            <stop offset=".6" stop-color="#ffdf91" />
+            <stop offset="1" stop-color="#ffad75" />
+          </linearGradient>
+        </defs>
+        <path
+          fill="url(#goldenNote)"
+          stroke="#fff1af"
+          stroke-width="1.5"
+          stroke-linejoin="round"
+          d="M32 21Q32 18 35 17L71 8Q75 7 75 11V54C75 68 50 72 50 60Q50 49 68 49V26L39 33V64C39 78 14 81 14 69Q14 58 32 59Z"
+        />
+        <path
+          d="M37 20 67 13M18 67Q20 63 25 63M55 57Q58 54 62 54"
+          fill="none"
+          stroke="#fff9da"
+          stroke-width="2.3"
+          stroke-linecap="round"
+        />
+        <path
+          fill="#ffecac"
+          d="M16 24Q17 33 24 34Q17 35 16 44Q15 35 8 34Q15 33 16 24M84 33Q85 39 90 40Q85 41 84 47Q83 41 78 40Q83 39 84 33"
+        />
+      </svg>
+      <h2 id="introTitle">Welcome, Radhika</h2>
+      <p>
+        I put together some old favourites and a few songs you might discover
+        here.
+      </p>
+      <p>
+        Pick a mood or press play. There’s a little note with every song. Swipe
+        the card whenever you’re ready for the next one.
+      </p>
+      <div class="signoff">— Rohan</div>
+      <form method="dialog"><button autofocus>Let’s listen</button></form>
+    </dialog>
+    <dialog id="welcome">
+      <div class="top">
+        <h2>How’s your heart?</h2>
+        <button aria-label="Close" class="close"></button>
+      </div>
+      <p>You pick the mood. I’ll handle the music.</p>
+      <div class="moods">
+        <button data-mood="sad">
+          <img src="moods/sad.webp" loading="lazy" alt="" /><b>Sad</b
+          ><small>A little company</small>
+        </button>
+        <button data-mood="happy">
+          <img src="moods/happy.webp" loading="lazy" alt="" /><b>Happy</b
+          ><small>Dance break!</small>
+        </button>
+        <button data-mood="angry">
+          <img src="moods/angry.webp" loading="lazy" alt="" /><b>Angry</b
+          ><small>Let it all out</small>
+        </button>
+        <button data-mood="peaceful">
+          <img src="moods/peaceful.webp" loading="lazy" alt="" /><b>Peaceful</b
+          ><small>Somewhere slow</small>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="sheet">
+      <div class="top">
+        <h2>Library <small id="count"></small></h2>
+        <button aria-label="Close" class="close"></button>
+      </div>
+      <nav>
+        <button data-cat="all">All songs</button
+        ><button data-cat="mood">This mood</button
+        ><button data-cat="fav">Favourites</button>
+      </nav>
+      <input
+        id="search"
+        type="search"
+        aria-label="Search songs or artists"
+        placeholder="Find a song or artist…"
+      />
+      <div id="list"></div>
+    </dialog>
+    <script src="songs.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

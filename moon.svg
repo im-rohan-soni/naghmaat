@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="930" viewBox="5 0 410 310">
+<defs>
+ <linearGradient id="moon" x2=".4" y2="1"><stop stop-color="#fff7cd"/><stop offset=".6" stop-color="#ffdf91"/><stop offset="1" stop-color="#ffad75"/></linearGradient>
+ <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#fffef6"/><stop offset=".8" stop-color="#fff4eb"/><stop offset="1" stop-color="#ffd6c9"/></linearGradient>
+ <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#ffbbcb"/><stop offset="1" stop-color="#f379a8"/></linearGradient>
+ <path id="star" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#ffecac"/>
+ <path id="heart" d="M0 9C-24-5-7-16 0-7C7-16 24-5 0 9Z" fill="url(#pink)"/>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M118 207v50m182-53v47M269 239v38" stroke="#ffe5a8" stroke-dasharray="2 4"/>
+<use href="#star" x="118" y="257"/><use href="#star" x="300" y="251"/><use href="#star" x="269" y="277"/>
+<path d="M215 8Q211 5 218 5C282 6 325 65 324 127C324 199 266 260 191 254C139 250 100 211 94 167Q93 157 99 165C140 222 224 210 264 155C297 108 270 31 215 8Z" fill="url(#moon)" stroke="#fff1af" stroke-width="3"/>
+<path d="M234 11Q286 20 307 72M311 82l2 8" fill="none" stroke="#fff9da" stroke-width="4"/>
+<g fill="#f69c60" opacity=".45"><circle cx="300" cy="147" r="10"/><circle cx="289" cy="161" r="4"/><circle cx="270" cy="210" r="8"/><circle cx="282" cy="201" r="3"/><circle cx="288" cy="83" r="5"/></g>
+<use href="#star" x="101" y="78"/><use href="#star" x="351" y="119"/><use href="#star" x="346" y="205"/><use href="#star" x="145" y="279"/><use href="#star" x="163" y="16"/>
+<use href="#heart" transform="translate(313 31) rotate(16) scale(.7)"/>
+<use href="#heart" transform="translate(57 168) rotate(-16) scale(.55)"/>
+<path fill="#ffaeca" d="M337 50l26-6v25c0 10-16 10-15 2q1-6 11-5V52l-18 4v19c0 9-16 10-15 2q1-6 11-5Z" transform="rotate(12 343 60)"/>
+<path fill="#ddd0ff" d="M48 102q5 6 13 8v6l-9-4v17c0 9-16 10-15 2q1-6 11-5Z" transform="rotate(-14 48 117)"/>
+</g></svg>
+
